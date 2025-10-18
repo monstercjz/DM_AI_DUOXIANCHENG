@@ -20,7 +20,8 @@ def gaussian_delay(mu: float, sigma: float, min_val: float = 0.05) -> float:
     # 确保不低于最小值
     clamped_delay = max(min_val, raw_delay)
     # 对最终结果进行四舍五入，模拟人类行为的“模糊”精度
-    return round(clamped_delay, random.randint(2, 3))
+    # return round(clamped_delay, random.randint(2, 3))
+    return clamped_delay
 
 
 class FollowUpActionProvider:

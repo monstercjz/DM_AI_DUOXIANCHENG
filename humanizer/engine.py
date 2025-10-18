@@ -129,7 +129,8 @@ class BehaviorEngine:
         final_delay = random.normalvariate(
             state.last_delay, state.last_delay * 0.2)
         # 对最终延迟进行四舍五入，模拟人类行为的“模糊”精度，保留2-3位小数
-        rounded_delay = round(final_delay, random.randint(2, 3))
+        # rounded_delay = round(final_delay, random.randint(2, 3))
+        rounded_delay = final_delay
         return max(0.02, rounded_delay), delay_type
 
     def get_mistake_probability(

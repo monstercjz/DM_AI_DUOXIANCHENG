@@ -54,7 +54,8 @@ class BaseStrategy:
         """
         执行一个带有人性化四舍五入的延迟。
         """
-        rounded_duration = round(duration, random.randint(2, 3))
+        # rounded_duration = round(duration, random.randint(2, 3))
+        rounded_duration = duration
         time.sleep(rounded_duration)
         logging.debug(f"执行人性化等待: {rounded_duration:.2f}s")
 
@@ -1042,7 +1043,8 @@ class BaseStrategy:
             delay = min(delay, max_interval)
             
         # 对最终延迟进行四舍五入，模拟人类行为的“模糊”精度
-        return round(delay, random.randint(2, 3))
+        # return round(delay, random.randint(2, 3))
+        return delay
 
     def _execute_action(self, action: str, params: dict):
         """
